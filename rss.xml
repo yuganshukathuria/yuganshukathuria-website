@@ -6,7 +6,15 @@
     <atom:link href="https://www.yuganshukathuria.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Perspectives on data, AI, cloud and technology leadership in financial services.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 10 Feb 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 12 Mar 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>If You Can’t Explain Where a Number Came From</title>
+      <link>https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html</guid>
+      <pubDate>Thu, 12 Mar 2026 09:00:00 +0000</pubDate>
+      <category>Data &amp; AI</category>
+      <description>If you cannot explain where a number came from, should an executive make a decision with it? Lineage is the quiet precondition for trusting data at all.</description>
+    </item>
     <item>
       <title>Why Enterprise AI Needs Better Governance</title>
       <link>https://www.yuganshukathuria.com/perspectives/why-enterprise-ai-needs-better-governance.html</link>
@@ -24,12 +32,28 @@
       <description>The label ‘data product’ has become fashionable. The idea underneath it is sound — and demanding. It asks teams to treat data with the same rigour they would any product people depend on.</description>
     </item>
     <item>
+      <title>Trust Is the Currency of a Data-Driven Organisation</title>
+      <link>https://www.yuganshukathuria.com/perspectives/trust-the-currency-of-a-data-driven-organisation.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/trust-the-currency-of-a-data-driven-organisation.html</guid>
+      <pubDate>Thu, 08 Jan 2026 09:00:00 +0000</pubDate>
+      <category>Financial Services</category>
+      <description>An organisation can be rich in data and poor in trust — and it is trust, not data, that is spent when a real decision is made.</description>
+    </item>
+    <item>
       <title>Making AI Measurable</title>
       <link>https://www.yuganshukathuria.com/perspectives/making-ai-measurable.html</link>
       <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/making-ai-measurable.html</guid>
       <pubDate>Tue, 02 Dec 2025 09:00:00 +0000</pubDate>
       <category>Data &amp; AI</category>
       <description>The question every board eventually asks about AI is the hardest one to answer well: what did it change? Measuring AI honestly is less about dashboards and more about deciding what counts.</description>
+    </item>
+    <item>
+      <title>Data Mesh Without the Chaos</title>
+      <link>https://www.yuganshukathuria.com/perspectives/data-mesh-without-the-chaos.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/data-mesh-without-the-chaos.html</guid>
+      <pubDate>Thu, 20 Nov 2025 09:00:00 +0000</pubDate>
+      <category>Delivery &amp; Operating Models</category>
+      <description>Data mesh is not decentralisation for its own sake. It is giving ownership to the people closest to the data — and holding them to one shared standard.</description>
     </item>
     <item>
       <title>Building Trust in Enterprise Data</title>
@@ -48,6 +72,14 @@
       <description>Delivering programmes is the price of entry for a technology leader, not the job itself. The harder, less visible work is judgement: knowing what to build, what to stop, and what to defend.</description>
     </item>
     <item>
+      <title>The Work Happens in the Gaps Between Teams</title>
+      <link>https://www.yuganshukathuria.com/perspectives/the-work-in-the-gaps-between-teams.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/the-work-in-the-gaps-between-teams.html</guid>
+      <pubDate>Thu, 25 Sep 2025 09:00:00 +0000</pubDate>
+      <category>Technology Leadership</category>
+      <description>Organisations are drawn as boxes, but the hardest work lives on the lines between them — where ownership is unclear and no one is quite responsible.</description>
+    </item>
+    <item>
       <title>Cloud Transformation in Financial Services</title>
       <link>https://www.yuganshukathuria.com/perspectives/cloud-transformation-in-financial-services.html</link>
       <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/cloud-transformation-in-financial-services.html</guid>
@@ -62,6 +94,14 @@
       <pubDate>Thu, 14 Aug 2025 09:00:00 +0000</pubDate>
       <category>Technology Leadership</category>
       <description>Transformation programmes are described in terms of systems and timelines, but they succeed or fail on something harder to plan: whether people can and will work differently.</description>
+    </item>
+    <item>
+      <title>Data Quality Comes Before AI</title>
+      <link>https://www.yuganshukathuria.com/perspectives/data-quality-before-ai.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/data-quality-before-ai.html</guid>
+      <pubDate>Thu, 31 Jul 2025 09:00:00 +0000</pubDate>
+      <category>Data &amp; AI</category>
+      <description>Every organisation wants AI. Far fewer want to do the unglamorous work it depends on. AI does not fix poor data — it industrialises it, at speed and scale.</description>
     </item>
     <item>
       <title>Enterprise Architecture in an AI World</title>

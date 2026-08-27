@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>If You Can’t Explain Where a Number Came From — Yuganshu Kathuria</title>
+<meta name="description" content="Data lineage is not documentation for its own sake. It is what lets a leader trust a number — and what lets AI be trusted at scale.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Yuganshu Kathuria">
+<link rel="canonical" href="https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yuganshu Kathuria">
+<meta property="og:title" content="If You Can’t Explain Where a Number Came From — Yuganshu Kathuria">
+<meta property="og:description" content="Data lineage is not documentation for its own sake. It is what lets a leader trust a number — and what lets AI be trusted at scale.">
+<meta property="og:url" content="https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html">
+<meta property="og:image" content="https://www.yuganshukathuria.com/assets/og-image.png">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="If You Can’t Explain Where a Number Came From — Yuganshu Kathuria">
+<meta name="twitter:description" content="Data lineage is not documentation for its own sake. It is what lets a leader trust a number — and what lets AI be trusted at scale.">
+<meta name="twitter:image" content="https://www.yuganshukathuria.com/assets/og-image.png">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Yuganshu Kathuria — Perspectives" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<script>(function(){try{var m=window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',m?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yuganshu Kathuria", "jobTitle": "Technology & Transformation Leader", "description": "Yuganshu Kathuria is a technology and transformation leader based in Frankfurt, working with global financial institutions on data, AI, cloud and enterprise architecture.", "url": "https://www.yuganshukathuria.com/", "address": {"@type": "PostalAddress", "addressLocality": "Frankfurt", "addressRegion": "Hesse", "addressCountry": "DE"}, "email": "mailto:yuganshu@yuganshukathuria.com", "knowsAbout": ["Data & AI transformation", "Enterprise data platforms", "Cloud transformation", "Enterprise architecture", "Capital markets", "Technology strategy", "Technology delivery"], "sameAs": ["https://www.linkedin.com/in/yuganshu-kathuria-b8aaaa55/"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Frankfurt School of Finance & Management"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "If You Can’t Explain Where a Number Came From", "description": "If you cannot explain where a number came from, should an executive make a decision with it? Lineage is the quiet precondition for trusting data at all.", "datePublished": "2026-03-12", "dateModified": "2026-03-12", "articleSection": "Data & AI", "inLanguage": "en-GB", "author": {"@type": "Person", "name": "Yuganshu Kathuria", "url": "https://www.yuganshukathuria.com/"}, "publisher": {"@type": "Person", "name": "Yuganshu Kathuria"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html"}, "image": "https://www.yuganshukathuria.com/assets/og-image.png"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><nav class="nav" aria-label="Primary">
+<a class="brand" href="/index.html"><span class="mono" aria-hidden="true">YK</span><span>Yuganshu Kathuria</span></a>
+<div class="nav-links" id="nav-links"><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/perspectives.html" aria-current="page">Perspectives</a><a href="/experience.html">Experience</a><a href="/contact.html">Contact</a></div>
+<div class="nav-actions">
+<a class="icon-btn" href="/search.html" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></a>
+<button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+<button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="nav-links" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></nav></div></header>
+<main id="main">
+<article>
+<section class="page-hero"><div class="wrap" style="max-width:52rem">
+<span class="tag">Data &amp; AI</span>
+<h1 style="margin-top:.9rem">If You Can’t Explain Where a Number Came From</h1>
+<p class="meta" style="margin-top:1.2rem;font-size:.95rem">
+<time datetime="2026-03-12">12 March 2026</time><span class="dot"></span><span>5 min read</span></p>
+</div></section>
+
+<div class="wrap" style="max-width:52rem">
+<div class="cover reveal" role="img" aria-label="Abstract illustration of a traced path from source to a single highlighted point." style="aspect-ratio:16/7;margin-bottom:clamp(2rem,4vw,3rem)"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="600" cy="250" r="150" fill="none" stroke="rgba(255,255,255,.16)"/>
+      <circle cx="600" cy="250" r="105" fill="none" stroke="rgba(255,255,255,.24)"/>
+      <circle cx="600" cy="250" r="60"  fill="none" stroke="rgba(140,178,224,.85)"/>
+      <line x1="120" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,.14)"/>
+      <circle cx="120" cy="250" r="6" fill="rgba(140,178,224,.95)"/>
+      <circle cx="290" cy="180" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="360" cy="330" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="600" cy="250" r="7" fill="#fff"/></svg></div>
+</div>
+
+<section class="section--tight" style="padding-top:0"><div class="wrap">
+<div class="prose-body reveal"><p>Here is a question that quietly decides how far an organisation can go with its data: if you cannot explain where a number came from, should an executive make a decision with it. Most people, asked directly, will say no. And yet decisions are made every day on figures whose origins no one in the room could actually trace.</p><p>Lineage — the ability to follow a number back through every transformation to its source — sounds like a technical concern, the sort of thing that lives in a tool and interests only engineers. It is in fact one of the most senior concerns there is, because it is the difference between a number you can defend and a number you merely hope is right.</p><h2>The board-pack number no one can trace</h2><p>Most people who have spent time near executive reporting have seen the same scene. A figure appears in a board pack. Someone senior asks a reasonable question about it — why it moved, what it includes, how it was derived. And the room goes quiet, because the honest answer is that the number passed through several hands and systems and no one present can reconstruct the path. The figure may well be correct. But no one can prove it, and in that moment its authority evaporates.</p><p>Lineage is what prevents that silence. When you can show where a number originated, what was done to it, and who is accountable for each step, a difficult question has a calm answer instead of an awkward pause. That is not a documentation nicety. It is what allows the number to carry weight, and it is inseparable from <a class="prose-link" href="/perspectives/data-quality-before-ai.html">data quality</a>: you cannot vouch for the quality of something whose journey you cannot describe.</p><p>The case becomes sharper still with AI in the picture. When a model consumes data from dozens of sources and produces an output at scale, the question of provenance does not disappear — it multiplies. If you could not trace a single number through a reporting chain, you certainly cannot trace a model's reasoning through an opaque pipeline. Lineage is the groundwork that makes AI explainable rather than merely confident.</p><p>None of this requires treating every field in the organisation as sacred. It requires deciding which data matters enough that a decision might rest on it, and making sure that data can be traced end to end. The test is simple, and worth applying more often than it is: if someone senior asked where this came from, could we answer without guessing. Where the answer is yes, trust follows. Where it is no, that is the work — and it is worth doing before, not after, the number ends up in front of someone who has to act on it.</p></div>
+<p style="margin-top:3rem"><a class="btn-arrow" href="/perspectives.html"><svg class="a" style="transform:rotate(180deg)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Back to all perspectives</a></p>
+</div></section>
+<section class="section"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Related</span><h2>Related perspectives</h2></div><div class="grid grid-2"><article class="article-card reveal"><a class="cover" href="/perspectives/data-quality-before-ai.html" aria-hidden="true" tabindex="-1"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="600" cy="250" r="150" fill="none" stroke="rgba(255,255,255,.16)"/>
+      <circle cx="600" cy="250" r="105" fill="none" stroke="rgba(255,255,255,.24)"/>
+      <circle cx="600" cy="250" r="60"  fill="none" stroke="rgba(140,178,224,.85)"/>
+      <line x1="120" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,.14)"/>
+      <circle cx="120" cy="250" r="6" fill="rgba(140,178,224,.95)"/>
+      <circle cx="290" cy="180" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="360" cy="330" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="600" cy="250" r="7" fill="#fff"/></svg></a><div><span class="tag">Data &amp; AI</span><h3><a href="/perspectives/data-quality-before-ai.html">Data Quality Comes Before AI</a></h3><p class="meta"><span>31 July 2025</span><span class="dot"></span><span>5 min read</span></p><p>Every organisation wants AI. Far fewer want to do the unglamorous work it depends on. AI does not fix poor data — it industrialises it, at speed and scale.</p></div></article><article class="article-card reveal"><a class="cover" href="/perspectives/building-trust-in-enterprise-data.html" aria-hidden="true" tabindex="-1"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="600" cy="250" r="150" fill="none" stroke="rgba(255,255,255,.16)"/>
+      <circle cx="600" cy="250" r="105" fill="none" stroke="rgba(255,255,255,.24)"/>
+      <circle cx="600" cy="250" r="60"  fill="none" stroke="rgba(140,178,224,.85)"/>
+      <line x1="120" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,.14)"/>
+      <circle cx="120" cy="250" r="6" fill="rgba(140,178,224,.95)"/>
+      <circle cx="290" cy="180" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="360" cy="330" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="600" cy="250" r="7" fill="#fff"/></svg></a><div><span class="tag">Data &amp; AI</span><h3><a href="/perspectives/building-trust-in-enterprise-data.html">Building Trust in Enterprise Data</a></h3><p class="meta"><span>6 November 2025</span><span class="dot"></span><span>5 min read</span></p><p>Trust in data is not established by a platform or a policy. It is earned slowly, through consistency, and lost quickly, through a single number that turns out to be wrong.</p></div></article></div></div></section>
+</article>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<a class="brand" href="/index.html"><span class="mono" aria-hidden="true">YK</span><span>Yuganshu Kathuria</span></a>
+<p>Technology and transformation leadership for financial institutions — data, AI, cloud and enterprise architecture. Based in Frankfurt.</p>
+</div>
+<div class="footer-col"><h4>Explore</h4>
+<a href="/about.html">About</a><a href="/perspectives.html">Perspectives</a>
+<a href="/experience.html">Experience</a><a href="/reading.html">Reading</a>
+<a href="/search.html">Search</a></div>
+<div class="footer-col"><h4>Connect</h4>
+<a href="/contact.html">Contact</a><a href="mailto:yuganshu@yuganshukathuria.com">Email</a>
+<a href="https://www.linkedin.com/in/yuganshu-kathuria-b8aaaa55/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="/rss.xml">RSS feed</a></div>
+<div class="footer-col"><h4>Legal</h4>
+<a href="/privacy.html">Privacy</a><a href="/imprint.html">Imprint</a></div>
+</div>
+<div class="footer-bottom">
+<p class="disc">The views expressed on this website are my own and do not necessarily reflect those of any current or former employer or client.</p>
+<p class="copy">&copy; <span data-year>2026</span> Yuganshu Kathuria &middot; Frankfurt, Germany</p>
+</div></div></footer>
+</body>
+</html>
