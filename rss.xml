@@ -6,7 +6,15 @@
     <atom:link href="https://www.yuganshukathuria.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Perspectives on data, AI, cloud and technology leadership in financial services.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 12 Mar 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 18 Jun 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Data Contracts Are Promises, Written Down</title>
+      <link>https://www.yuganshukathuria.com/perspectives/data-contracts-promises-written-down.html</link>
+      <guid isPermaLink="true">https://www.yuganshukathuria.com/perspectives/data-contracts-promises-written-down.html</guid>
+      <pubDate>Thu, 18 Jun 2026 09:00:00 +0000</pubDate>
+      <category>Data &amp; AI</category>
+      <description>A data contract is a promise between the team that produces data and the teams that depend on it. Most data breaks because that promise was never written down.</description>
+    </item>
     <item>
       <title>If You Can’t Explain Where a Number Came From</title>
       <link>https://www.yuganshukathuria.com/perspectives/data-lineage-and-trust.html</link>

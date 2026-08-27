@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Contracts Are Promises, Written Down — Yuganshu Kathuria</title>
+<meta name="description" content="A data contract is an explicit promise between producer and consumer. Why writing it down is what makes decentralised data dependable.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Yuganshu Kathuria">
+<link rel="canonical" href="https://www.yuganshukathuria.com/perspectives/data-contracts-promises-written-down.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yuganshu Kathuria">
+<meta property="og:title" content="Data Contracts Are Promises, Written Down — Yuganshu Kathuria">
+<meta property="og:description" content="A data contract is an explicit promise between producer and consumer. Why writing it down is what makes decentralised data dependable.">
+<meta property="og:url" content="https://www.yuganshukathuria.com/perspectives/data-contracts-promises-written-down.html">
+<meta property="og:image" content="https://www.yuganshukathuria.com/assets/og-image.png">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data Contracts Are Promises, Written Down — Yuganshu Kathuria">
+<meta name="twitter:description" content="A data contract is an explicit promise between producer and consumer. Why writing it down is what makes decentralised data dependable.">
+<meta name="twitter:image" content="https://www.yuganshukathuria.com/assets/og-image.png">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Yuganshu Kathuria — Perspectives" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<script>(function(){try{var m=window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.setAttribute('data-theme',m?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yuganshu Kathuria", "jobTitle": "Technology & Transformation Leader", "description": "Yuganshu Kathuria is a technology and transformation leader based in Frankfurt, working with global financial institutions on data, AI, cloud and enterprise architecture.", "url": "https://www.yuganshukathuria.com/", "address": {"@type": "PostalAddress", "addressLocality": "Frankfurt", "addressRegion": "Hesse", "addressCountry": "DE"}, "email": "mailto:yuganshu@yuganshukathuria.com", "knowsAbout": ["Data & AI transformation", "Enterprise data platforms", "Cloud transformation", "Enterprise architecture", "Capital markets", "Technology strategy", "Technology delivery"], "sameAs": ["https://www.linkedin.com/in/yuganshu-kathuria-b8aaaa55/"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "Frankfurt School of Finance & Management"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Data Contracts Are Promises, Written Down", "description": "A data contract is a promise between the team that produces data and the teams that depend on it. Most data breaks because that promise was never written down.", "datePublished": "2026-06-18", "dateModified": "2026-06-18", "articleSection": "Data & AI", "inLanguage": "en-GB", "author": {"@type": "Person", "name": "Yuganshu Kathuria", "url": "https://www.yuganshukathuria.com/"}, "publisher": {"@type": "Person", "name": "Yuganshu Kathuria"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.yuganshukathuria.com/perspectives/data-contracts-promises-written-down.html"}, "image": "https://www.yuganshukathuria.com/assets/og-image.png"}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><nav class="nav" aria-label="Primary">
+<a class="brand" href="/index.html"><span class="mono" aria-hidden="true">YK</span><span>Yuganshu Kathuria</span></a>
+<div class="nav-links" id="nav-links"><a href="/index.html">Home</a><a href="/about.html">About</a><a href="/perspectives.html" aria-current="page">Perspectives</a><a href="/experience.html">Experience</a><a href="/contact.html">Contact</a></div>
+<div class="nav-actions">
+<a class="icon-btn" href="/search.html" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></a>
+<button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button>
+<button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-controls="nav-links" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></nav></div></header>
+<main id="main">
+<article>
+<section class="page-hero"><div class="wrap" style="max-width:52rem">
+<span class="tag">Data &amp; AI</span>
+<h1 style="margin-top:.9rem">Data Contracts Are Promises, Written Down</h1>
+<p class="meta" style="margin-top:1.2rem;font-size:.95rem">
+<time datetime="2026-06-18">18 June 2026</time><span class="dot"></span><span>5 min read</span></p>
+</div></section>
+
+<div class="wrap" style="max-width:52rem">
+<div class="cover reveal" role="img" aria-label="Abstract illustration of two connected points bound by a defined line, representing an agreement." style="aspect-ratio:16/7;margin-bottom:clamp(2rem,4vw,3rem)"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="600" cy="250" r="150" fill="none" stroke="rgba(255,255,255,.16)"/>
+      <circle cx="600" cy="250" r="105" fill="none" stroke="rgba(255,255,255,.24)"/>
+      <circle cx="600" cy="250" r="60"  fill="none" stroke="rgba(140,178,224,.85)"/>
+      <line x1="120" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,.14)"/>
+      <circle cx="120" cy="250" r="6" fill="rgba(140,178,224,.95)"/>
+      <circle cx="290" cy="180" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="360" cy="330" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="600" cy="250" r="7" fill="#fff"/></svg></div>
+</div>
+
+<section class="section--tight" style="padding-top:0"><div class="wrap">
+<div class="prose-body reveal"><p>A data contract is a promise between the team that produces a piece of data and the teams that depend on it. That is the whole idea, and it is worth stating plainly, because most conversations about data contracts drift quickly into tooling and formats and lose the point. The point is the promise. Most data breaks not because the technology failed, but because the promise was never written down — and so was never really made.</p><p>In any organisation of scale, teams consume each other's data constantly, and they do it on a web of unspoken assumptions: that a field will keep its meaning, that a figure will arrive on time, that a column will not quietly disappear. These assumptions usually hold, right up until the day a producing team makes a sensible change to its own system with no idea who downstream was relying on the old behaviour. Nothing malicious happens. Something simply moves, and three weeks later a report is wrong and nobody can say why.</p><h2>An interface, not a document</h2><p>A data contract makes those assumptions explicit and mutual. It states what the data is, what each field means, what quality can be expected, how often it updates, and who is accountable for it. In that sense it is less a document than an interface — the same idea that lets one piece of software depend on another without knowing its internals. The producer commits to the interface; the consumer is free to build on it; and change happens through the contract rather than by surprise.</p><p>This is what turns a <a class="prose-link" href="/perspectives/data-products-beyond-the-buzzword.html">data product</a> from a nice phrase into something dependable, and it is the missing half of most <a class="prose-link" href="/perspectives/data-mesh-without-the-chaos.html">data mesh</a> efforts. Distributing ownership to the teams closest to the data only works if each of those teams makes a promise the rest of the organisation can rely on. Without contracts, federation is just fragmentation; with them, a team can consume another team's data without having to know, or trust, the team behind it.</p><p>The hard part, as ever, is not the specification. It is the commitment to honour it. A contract means treating a breaking change as a breaking change — versioning it, giving notice, supporting the old shape until consumers have moved — rather than shipping it on a Tuesday and dealing with the fallout. That discipline is cultural before it is technical, and it is the part that tooling cannot supply.</p><p>The test is simple. Ask a team that depends on someone else's data what exactly they are owed — what they can rely on, and what would count as a breach. If they can point to it, a contract exists, whether or not anyone calls it that. If they answer with a shrug and a hopeful assumption, then they are not relying on a promise. They are relying on luck. Writing the promise down is how an organisation stops depending on luck and starts depending on data.</p></div>
+<p style="margin-top:3rem"><a class="btn-arrow" href="/perspectives.html"><svg class="a" style="transform:rotate(180deg)" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Back to all perspectives</a></p>
+</div></section>
+<section class="section"><div class="wrap"><div class="section-head reveal"><span class="eyebrow">Related</span><h2>Related perspectives</h2></div><div class="grid grid-2"><article class="article-card reveal"><a class="cover" href="/perspectives/data-products-beyond-the-buzzword.html" aria-hidden="true" tabindex="-1"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="600" cy="250" r="150" fill="none" stroke="rgba(255,255,255,.16)"/>
+      <circle cx="600" cy="250" r="105" fill="none" stroke="rgba(255,255,255,.24)"/>
+      <circle cx="600" cy="250" r="60"  fill="none" stroke="rgba(140,178,224,.85)"/>
+      <line x1="120" y1="250" x2="600" y2="250" stroke="rgba(255,255,255,.14)"/>
+      <circle cx="120" cy="250" r="6" fill="rgba(140,178,224,.95)"/>
+      <circle cx="290" cy="180" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="360" cy="330" r="5" fill="rgba(255,255,255,.55)"/>
+      <circle cx="600" cy="250" r="7" fill="#fff"/></svg></a><div><span class="tag">Data &amp; AI</span><h3><a href="/perspectives/data-products-beyond-the-buzzword.html">Data Products Beyond the Buzzword</a></h3><p class="meta"><span>14 January 2026</span><span class="dot"></span><span>5 min read</span></p><p>The label ‘data product’ has become fashionable. The idea underneath it is sound — and demanding. It asks teams to treat data with the same rigour they would any product people depend on.</p></div></article><article class="article-card reveal"><a class="cover" href="/perspectives/data-mesh-without-the-chaos.html" aria-hidden="true" tabindex="-1"><svg class="cover-art " viewBox="0 0 760 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#12315a"/></linearGradient></defs><rect width="760" height="500" fill="url(#cg)"/><rect width="760" height="500" fill="none"/>
+      <circle cx="330" cy="250" r="120" fill="none" stroke="rgba(255,255,255,.20)"/>
+      <circle cx="470" cy="250" r="120" fill="none" stroke="rgba(140,178,224,.9)"/>
+      <g stroke="rgba(255,255,255,.28)">
+        <line x1="150" y1="410" x2="650" y2="410"/>
+        <line x1="210" y1="398" x2="210" y2="422"/>
+        <line x1="330" y1="398" x2="330" y2="422"/>
+        <line x1="450" y1="398" x2="450" y2="422"/>
+        <line x1="570" y1="398" x2="570" y2="422"/>
+      </g></svg></a><div><span class="tag">Delivery &amp; Operating Models</span><h3><a href="/perspectives/data-mesh-without-the-chaos.html">Data Mesh Without the Chaos</a></h3><p class="meta"><span>20 November 2025</span><span class="dot"></span><span>6 min read</span></p><p>Data mesh is not decentralisation for its own sake. It is giving ownership to the people closest to the data — and holding them to one shared standard.</p></div></article></div></div></section>
+</article>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="footer-top">
+<div class="footer-brand">
+<a class="brand" href="/index.html"><span class="mono" aria-hidden="true">YK</span><span>Yuganshu Kathuria</span></a>
+<p>Technology and transformation leadership for financial institutions — data, AI, cloud and enterprise architecture. Based in Frankfurt.</p>
+</div>
+<div class="footer-col"><h4>Explore</h4>
+<a href="/about.html">About</a><a href="/perspectives.html">Perspectives</a>
+<a href="/experience.html">Experience</a><a href="/reading.html">Reading</a>
+<a href="/search.html">Search</a></div>
+<div class="footer-col"><h4>Connect</h4>
+<a href="/contact.html">Contact</a><a href="mailto:yuganshu@yuganshukathuria.com">Email</a>
+<a href="https://www.linkedin.com/in/yuganshu-kathuria-b8aaaa55/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="/rss.xml">RSS feed</a></div>
+<div class="footer-col"><h4>Legal</h4>
+<a href="/privacy.html">Privacy</a><a href="/imprint.html">Imprint</a></div>
+</div>
+<div class="footer-bottom">
+<p class="disc">The views expressed on this website are my own and do not necessarily reflect those of any current or former employer or client.</p>
+<p class="copy">&copy; <span data-year>2026</span> Yuganshu Kathuria &middot; Frankfurt, Germany</p>
+</div></div></footer>
+</body>
+</html>
